@@ -1,4 +1,5 @@
 require "active_support/core_ext/integer/time"
+#require "uglifier"
 
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
@@ -27,7 +28,9 @@ Rails.application.configure do
   config.serve_static_assets = true
 
   config.assets.css_compressor = :sassc
-  config.assets.js_compressor  = :uglifier
+  config.assets.configure do |env|
+    env.js_compressor = :uglifier
+  end
   config.assets.compile        = true
   config.assets.digest         = true
   config.assets.gzip           = true

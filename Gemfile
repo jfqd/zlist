@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-gem "rails", "~> 6.1.7.3"
+gem "rails", "7.1"
 gem 'responders'
 
 # TODO: migrate database config and swith to psych >= 4!
