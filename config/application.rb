@@ -10,6 +10,8 @@ Bundler.require(*Rails.groups)
 ENV["RAILS_ENV"] ||= ENV["RACK_ENV"] ||= "production"
 Dotenv.load ".env.#{ENV["RAILS_ENV"]}", '.env'
 
+::ActiveSupport::Cache.format_version = 7.0
+
 module Zlist
   class Application < Rails::Application
     # Settings in config/environments/* take precedence over those specified here.
