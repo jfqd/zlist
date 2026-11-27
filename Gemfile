@@ -22,7 +22,7 @@ group :assets do
   gem 'sprockets-rails', :require => 'sprockets/railtie'
 end
 
-gem "dynamic_form"
+# gem "dynamic_form"
 gem "haml"
 gem "htmlentities"
 gem "jquery-rails"
@@ -44,3 +44,7 @@ group :development do
 end
 
 # gem 'listen'
+
+source 'https://gemsrv.qutic.net/' do
+  gem 'dynamic_form'
+end
